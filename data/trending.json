@@ -1,30 +1,11 @@
 [
   {
-    "name": "100x-engineer-skill",
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 3256,
-    "daily_stars": 342,
-    "language": "JavaScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "cursor",
-      "formal-verification"
-    ],
-    "created_at": "2026-11-23T11:06:07",
-    "updated_at": "2026-12-01T22:56:58"
-  },
-  {
     "name": "opengame",
     "full_name": "nexu-io/opengame",
     "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 4516,
-    "daily_stars": 337,
+    "stars": 4907,
+    "daily_stars": 391,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -49,15 +30,34 @@
       "wechat-minigame"
     ],
     "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-01T22:44:38"
+    "updated_at": "2026-12-02T21:45:06"
+  },
+  {
+    "name": "100x-engineer-skill",
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "stars": 3607,
+    "daily_stars": 351,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "formal-verification"
+    ],
+    "created_at": "2026-11-23T11:06:07",
+    "updated_at": "2026-12-02T21:38:31"
   },
   {
     "name": "llm.asm",
     "full_name": "alesha-pro/llm.asm",
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
     "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 4574,
-    "daily_stars": 320,
+    "stars": 4911,
+    "daily_stars": 337,
     "language": "Assembly",
     "topics": [
       "assembly",
@@ -72,64 +72,15 @@
       "x86-64"
     ],
     "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-01T22:51:00"
-  },
-  {
-    "name": "vork",
-    "full_name": "voyager-so/vork",
-    "description": "Headless 3D and VFX engine for agents. Research preview.",
-    "url": "https://github.com/voyager-so/vork",
-    "stars": 2175,
-    "daily_stars": 279,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "ai-agents",
-      "gpu",
-      "metal",
-      "ray-tracing",
-      "rendering",
-      "rust",
-      "slang",
-      "vfx",
-      "vulkan"
-    ],
-    "created_at": "2026-11-05T22:37:07",
-    "updated_at": "2026-12-01T22:58:19"
-  },
-  {
-    "name": "exact",
-    "full_name": "expo/exact",
-    "description": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.",
-    "url": "https://github.com/expo/exact",
-    "stars": 5631,
-    "daily_stars": 203,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "appkit",
-      "coding-agents",
-      "cross-platform",
-      "css",
-      "ios",
-      "linux",
-      "macos",
-      "native-apps",
-      "rust",
-      "swift",
-      "uikit",
-      "web"
-    ],
-    "created_at": "2026-11-02T01:29:01",
-    "updated_at": "2026-12-01T22:51:14"
+    "updated_at": "2026-12-02T21:48:58"
   },
   {
     "name": "fast-anything",
     "full_name": "EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 5311,
-    "daily_stars": 178,
+    "stars": 5534,
+    "daily_stars": 223,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -154,93 +105,15 @@
       "typescript"
     ],
     "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-01T22:27:11"
-  },
-  {
-    "name": "clipy",
-    "full_name": "clipy-recorder/clipy",
-    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-    "url": "https://github.com/clipy-recorder/clipy",
-    "stars": 1826,
-    "daily_stars": 103,
-    "language": "Rust",
-    "topics": [
-      "agent-readable",
-      "ai-agents",
-      "arec",
-      "claude-code",
-      "codex",
-      "cursor",
-      "local-first",
-      "macos",
-      "privacy",
-      "rust",
-      "screen-recorder",
-      "screen-recording",
-      "tauri",
-      "transcription",
-      "typescript",
-      "windows"
-    ],
-    "created_at": "2026-11-22T16:08:49",
-    "updated_at": "2026-12-01T22:18:02"
-  },
-  {
-    "name": "ratchet",
-    "full_name": "itsthecsguy/ratchet",
-    "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-    "url": "https://github.com/itsthecsguy/ratchet",
-    "stars": 324,
-    "daily_stars": 82,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "cli",
-      "codex",
-      "cursor",
-      "developer-tools",
-      "linter",
-      "rust"
-    ],
-    "created_at": "2026-11-28T03:22:29",
-    "updated_at": "2026-12-01T22:44:22"
-  },
-  {
-    "name": "kubai-icons",
-    "full_name": "kubai087/kubai-icons",
-    "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
-    "url": "https://github.com/kubai087/kubai-icons",
-    "stars": 1625,
-    "daily_stars": 61,
-    "language": "JavaScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "animated-icons",
-      "animation",
-      "claude",
-      "claude-skill",
-      "codex",
-      "design-system",
-      "hover-effects",
-      "icon-set",
-      "icons",
-      "react",
-      "svg",
-      "svg-icons",
-      "vue"
-    ],
-    "created_at": "2026-11-03T09:52:39",
-    "updated_at": "2026-12-01T18:12:46"
+    "updated_at": "2026-12-02T21:34:12"
   },
   {
     "name": "mobile-agent-testers",
     "full_name": "pierridotite/mobile-agent-testers",
     "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
     "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "stars": 3008,
-    "daily_stars": 60,
+    "stars": 3201,
+    "daily_stars": 193,
     "language": "Python",
     "topics": [
       "accessibility-testing",
@@ -265,6 +138,128 @@
       "ui-testing"
     ],
     "created_at": "2026-11-16T19:11:44",
-    "updated_at": "2026-12-01T22:34:21"
+    "updated_at": "2026-12-02T21:49:22"
+  },
+  {
+    "name": "clara",
+    "full_name": "sherwinvishesh/clara",
+    "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "url": "https://github.com/sherwinvishesh/clara",
+    "stars": 743,
+    "daily_stars": 193,
+    "language": "TypeScript",
+    "topics": [
+      "agile",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "git-worktree",
+      "kanban",
+      "markdown",
+      "mcp",
+      "model-context-protocol",
+      "project-management",
+      "typescript"
+    ],
+    "created_at": "2026-11-26T23:46:06",
+    "updated_at": "2026-12-02T21:44:52"
+  },
+  {
+    "name": "lumreels",
+    "full_name": "lumtekvn/lumreels",
+    "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "stars": 343,
+    "daily_stars": 124,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "mcp",
+      "reels",
+      "short-video",
+      "text-to-video",
+      "video-generation",
+      "vietnamese",
+      "webgl"
+    ],
+    "created_at": "2026-11-27T17:34:40",
+    "updated_at": "2026-12-02T21:15:25"
+  },
+  {
+    "name": "vertov-screen-recorder",
+    "full_name": "ankurmans/vertov-screen-recorder",
+    "description": "Open-source screen recorder and video messaging for Show-First Work.",
+    "url": "https://github.com/ankurmans/vertov-screen-recorder",
+    "stars": 437,
+    "daily_stars": 87,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "cloudflare-workers",
+      "loom-alternative",
+      "mcp",
+      "screen-recorder",
+      "self-hosted",
+      "video-messaging"
+    ],
+    "created_at": "2026-11-21T13:22:12",
+    "updated_at": "2026-12-02T21:25:04"
+  },
+  {
+    "name": "infinitary-apps",
+    "full_name": "infinitary-labs/infinitary-apps",
+    "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
+    "stars": 619,
+    "daily_stars": 83,
+    "language": "TypeScript",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude",
+      "codex",
+      "desktop-app",
+      "multi-agent",
+      "open-source"
+    ],
+    "created_at": "2026-11-19T16:28:22",
+    "updated_at": "2026-12-02T21:48:52"
+  },
+  {
+    "name": "coding.sh",
+    "full_name": "jackulau/coding.sh",
+    "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+    "url": "https://github.com/jackulau/coding.sh",
+    "stars": 381,
+    "daily_stars": 65,
+    "language": "TypeScript",
+    "topics": [
+      "agent-evals",
+      "agent-observability",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "evals",
+      "llm-evals",
+      "llm-evaluation",
+      "llm-observability",
+      "llmops",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "observability",
+      "opentelemetry",
+      "self-hosted",
+      "sqlite",
+      "tracing"
+    ],
+    "created_at": "2026-11-07T02:57:14",
+    "updated_at": "2026-12-02T21:49:49"
   }
 ]
