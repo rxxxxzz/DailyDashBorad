@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 6830,
-    "daily_stars": 1666,
+    "stars": 7665,
+    "daily_stars": 835,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,15 +18,35 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-04T13:55:58"
+    "updated_at": "2026-12-04T23:25:45"
+  },
+  {
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "url": "https://github.com/microsoft/FreeHand",
+    "stars": 1714,
+    "daily_stars": 210,
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "created_at": "2026-11-17T09:07:41",
+    "updated_at": "2026-12-04T23:18:24"
   },
   {
     "name": "fast-anything",
     "full_name": "EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 6271,
-    "daily_stars": 419,
+    "stars": 6443,
+    "daily_stars": 172,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -51,57 +71,57 @@
       "typescript"
     ],
     "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-04T13:52:37"
+    "updated_at": "2026-12-04T23:25:58"
   },
   {
-    "name": "FreeHand",
-    "full_name": "microsoft/FreeHand",
-    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-    "url": "https://github.com/microsoft/FreeHand",
-    "stars": 1504,
-    "daily_stars": 362,
-    "language": "Python",
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 5831,
+    "daily_stars": 129,
+    "language": "Assembly",
     "topics": [
-      "agent-harness",
-      "agentopt",
-      "ai-agents",
-      "cli",
-      "coding-agent",
-      "llm-agents",
-      "terminal-agent"
-    ],
-    "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-04T13:49:16"
-  },
-  {
-    "name": "how-to-train-your-gpt-zh",
-    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
-    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 357,
-    "daily_stars": 316,
-    "language": "Jupyter Notebook",
-    "topics": [
-      "chinese",
-      "deep-learning",
-      "from-scratch",
-      "gpt",
+      "assembly",
+      "avx2",
+      "bare-metal",
       "llm",
-      "lora",
-      "pytorch",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
       "transformer",
-      "tutorial"
+      "x86-64"
     ],
-    "created_at": "2026-12-01T09:45:30",
-    "updated_at": "2026-12-04T13:26:32"
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-04T23:16:57"
+  },
+  {
+    "name": "100x-engineer-skill",
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "stars": 4257,
+    "daily_stars": 88,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "formal-verification"
+    ],
+    "created_at": "2026-11-23T11:06:07",
+    "updated_at": "2026-12-04T22:59:33"
   },
   {
     "name": "opengame",
     "full_name": "nexu-io/opengame",
     "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 5387,
-    "daily_stars": 173,
+    "stars": 5452,
+    "daily_stars": 65,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -126,57 +146,42 @@
       "wechat-minigame"
     ],
     "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-04T13:54:03"
+    "updated_at": "2026-12-04T23:19:11"
   },
   {
-    "name": "100x-engineer-skill",
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 4169,
-    "daily_stars": 171,
-    "language": "JavaScript",
+    "name": "clara",
+    "full_name": "sherwinvishesh/clara",
+    "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "url": "https://github.com/sherwinvishesh/clara",
+    "stars": 864,
+    "daily_stars": 52,
+    "language": "TypeScript",
     "topics": [
-      "agent-skills",
+      "agile",
       "ai-agents",
       "claude-code",
+      "cli",
       "codex",
-      "cursor",
-      "formal-verification"
+      "coding-agents",
+      "developer-tools",
+      "git-worktree",
+      "kanban",
+      "markdown",
+      "mcp",
+      "model-context-protocol",
+      "project-management",
+      "typescript"
     ],
-    "created_at": "2026-11-23T11:06:07",
-    "updated_at": "2026-12-04T13:56:04"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 5702,
-    "daily_stars": 144,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-04T13:49:04"
+    "created_at": "2026-11-26T23:46:06",
+    "updated_at": "2026-12-04T23:23:27"
   },
   {
     "name": "vork",
     "full_name": "voyager-so/vork",
     "description": "Headless 3D and VFX engine for agents. Research preview.",
     "url": "https://github.com/voyager-so/vork",
-    "stars": 2399,
-    "daily_stars": 62,
+    "stars": 2429,
+    "daily_stars": 30,
     "language": "Rust",
     "topics": [
       "3d",
@@ -191,48 +196,34 @@
       "vulkan"
     ],
     "created_at": "2026-11-05T22:37:07",
-    "updated_at": "2026-12-04T13:41:47"
+    "updated_at": "2026-12-04T23:25:40"
   },
   {
-    "name": "mobile-agent-testers",
-    "full_name": "pierridotite/mobile-agent-testers",
-    "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-    "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "stars": 3488,
-    "daily_stars": 50,
-    "language": "Python",
+    "name": "muse-agent-operations-kit",
+    "full_name": "Chisiki1/muse-agent-operations-kit",
+    "description": "Adoption kit for personal AI agent operations (Muse), plus two generalized skill documents — defect discovery, and the defect fixing and verification loop. Designs and procedures only, in Japanese and English.",
+    "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+    "stars": 249,
+    "daily_stars": 30,
+    "language": null,
     "topics": [
-      "accessibility-testing",
+      "agent-operations",
       "ai-agents",
-      "ai-testing",
-      "android",
-      "android-emulator",
-      "claude",
-      "claude-code",
-      "e2e-testing",
-      "exploratory-testing",
-      "expo",
-      "flutter",
-      "github-actions",
-      "ios",
-      "ios-simulator",
-      "llm",
-      "mobile-testing",
-      "qa",
-      "react-native",
-      "test-automation",
-      "ui-testing"
+      "code-audit",
+      "llm-agents",
+      "self-improvement",
+      "software-quality"
     ],
-    "created_at": "2026-11-16T19:11:44",
-    "updated_at": "2026-12-04T13:54:09"
+    "created_at": "2026-11-11T14:37:11",
+    "updated_at": "2026-12-04T23:21:56"
   },
   {
     "name": "CleanJepa",
     "full_name": "HappyFox001/CleanJepa",
     "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
     "url": "https://github.com/HappyFox001/CleanJepa",
-    "stars": 251,
-    "daily_stars": 47,
+    "stars": 281,
+    "daily_stars": 30,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -248,6 +239,6 @@
       "world-models"
     ],
     "created_at": "2026-11-30T16:35:05",
-    "updated_at": "2026-12-04T13:24:03"
+    "updated_at": "2026-12-04T22:53:07"
   }
 ]
