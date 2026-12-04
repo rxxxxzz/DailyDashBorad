@@ -1,67 +1,32 @@
 [
   {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 4911,
-    "daily_stars": 337,
-    "language": "Assembly",
+    "name": "forma",
+    "full_name": "wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "url": "https://github.com/wrong-nebula/forma",
+    "stars": 5164,
+    "daily_stars": 4907,
+    "language": "Rust",
     "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-02T21:48:58"
-  },
-  {
-    "name": "opengame",
-    "full_name": "nexu-io/opengame",
-    "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "url": "https://github.com/nexu-io/opengame",
-    "stars": 4907,
-    "daily_stars": 391,
-    "language": "TypeScript",
-    "topics": [
-      "agent-skills",
+      "3d",
+      "3mf",
       "ai-agents",
-      "ai-game-generator",
-      "claude-code",
-      "codex",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "game-development",
-      "game-engine",
-      "indie-game",
-      "local-first",
+      "cad",
+      "gltf",
       "mcp",
-      "mini-games",
-      "threejs",
-      "unity",
-      "unreal-engine",
-      "vibe-coding",
-      "wechat-minigame"
+      "rust",
+      "step"
     ],
-    "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-02T21:45:06"
+    "created_at": "2026-12-02T18:09:07",
+    "updated_at": "2026-12-04T01:20:20"
   },
   {
     "name": "clara",
     "full_name": "sherwinvishesh/clara",
     "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
     "url": "https://github.com/sherwinvishesh/clara",
-    "stars": 743,
-    "daily_stars": 193,
+    "stars": 803,
+    "daily_stars": 60,
     "language": "TypeScript",
     "topics": [
       "agile",
@@ -80,15 +45,15 @@
       "typescript"
     ],
     "created_at": "2026-11-26T23:46:06",
-    "updated_at": "2026-12-02T21:44:52"
+    "updated_at": "2026-12-04T00:42:51"
   },
   {
     "name": "unprompted",
     "full_name": "mocasus/unprompted",
     "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 526,
-    "daily_stars": 0,
+    "stars": 602,
+    "daily_stars": 76,
     "language": "JavaScript",
     "topics": [
       "accessibility",
@@ -112,58 +77,15 @@
       "web-design"
     ],
     "created_at": "2026-11-29T15:09:21",
-    "updated_at": "2026-12-02T21:51:12"
-  },
-  {
-    "name": "garimpo",
-    "full_name": "matheusmongarde/garimpo",
-    "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
-    "url": "https://github.com/matheusmongarde/garimpo",
-    "stars": 383,
-    "daily_stars": 18,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "brasil",
-      "claude-code",
-      "google-maps",
-      "google-maps-scraper",
-      "lead-generation",
-      "open-source",
-      "prospecting",
-      "whatsapp"
-    ],
-    "created_at": "2026-11-24T23:58:18",
-    "updated_at": "2026-12-02T21:52:12"
-  },
-  {
-    "name": "ratchet",
-    "full_name": "itsthecsguy/ratchet",
-    "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-    "url": "https://github.com/itsthecsguy/ratchet",
-    "stars": 370,
-    "daily_stars": 46,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "cli",
-      "codex",
-      "cursor",
-      "developer-tools",
-      "linter",
-      "rust"
-    ],
-    "created_at": "2026-11-28T03:22:29",
-    "updated_at": "2026-12-02T21:44:58"
+    "updated_at": "2026-12-04T01:17:23"
   },
   {
     "name": "lumreels",
     "full_name": "lumtekvn/lumreels",
     "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
     "url": "https://github.com/lumtekvn/lumreels",
-    "stars": 343,
-    "daily_stars": 124,
+    "stars": 480,
+    "daily_stars": 137,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -177,58 +99,69 @@
       "webgl"
     ],
     "created_at": "2026-11-27T17:34:40",
-    "updated_at": "2026-12-02T21:15:25"
+    "updated_at": "2026-12-04T01:08:31"
   },
   {
-    "name": "open-robotics-plugin",
-    "full_name": "eust-w/open-robotics-plugin",
-    "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
-    "url": "https://github.com/eust-w/open-robotics-plugin",
-    "stars": 267,
-    "daily_stars": 46,
-    "language": "Python",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "cursor",
-      "gemini-cli",
-      "mujoco",
-      "robotics",
-      "sim2real"
-    ],
-    "created_at": "2026-11-25T17:42:27",
-    "updated_at": "2026-12-02T21:32:40"
-  },
-  {
-    "name": "forma",
-    "full_name": "wrong-nebula/forma",
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "url": "https://github.com/wrong-nebula/forma",
-    "stars": 257,
-    "daily_stars": 0,
+    "name": "ratchet",
+    "full_name": "itsthecsguy/ratchet",
+    "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "stars": 381,
+    "daily_stars": 11,
     "language": "Rust",
     "topics": [
-      "3d",
-      "3mf",
       "ai-agents",
-      "cad",
-      "gltf",
-      "mcp",
-      "rust",
-      "step"
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "linter",
+      "rust"
     ],
-    "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-02T21:52:28"
+    "created_at": "2026-11-28T03:22:29",
+    "updated_at": "2026-12-03T22:10:52"
+  },
+  {
+    "name": "zapflow",
+    "full_name": "matheusmongarde/zapflow",
+    "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "stars": 321,
+    "daily_stars": 90,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "baileys",
+      "brasil",
+      "chatbot",
+      "claude",
+      "crm",
+      "kanban",
+      "mcp",
+      "nodejs",
+      "open-source",
+      "openai",
+      "pix",
+      "react",
+      "self-hosted",
+      "sqlite",
+      "typescript",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-bot",
+      "whatsapp-crm"
+    ],
+    "created_at": "2026-12-02T01:45:35",
+    "updated_at": "2026-12-04T01:06:20"
   },
   {
     "name": "agent-desktop-fleet",
     "full_name": "CodeGeek04/agent-desktop-fleet",
     "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
     "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-    "stars": 253,
-    "daily_stars": 10,
+    "stars": 254,
+    "daily_stars": 1,
     "language": "Go",
     "topics": [
       "ai-agents",
@@ -239,6 +172,85 @@
       "sandbox"
     ],
     "created_at": "2026-11-27T12:19:13",
-    "updated_at": "2026-12-02T20:58:48"
+    "updated_at": "2026-12-03T16:11:48"
+  },
+  {
+    "name": "ComfyUI",
+    "full_name": "PrivateInverter/ComfyUI",
+    "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+    "url": "https://github.com/PrivateInverter/ComfyUI",
+    "stars": 214,
+    "daily_stars": 0,
+    "language": null,
+    "topics": [
+      "ai",
+      "comfyui",
+      "custom-nodes",
+      "desktop-app",
+      "diffusion",
+      "flux",
+      "generative-ai",
+      "gpu",
+      "image-generation",
+      "img2img",
+      "local-ai",
+      "no-cloud",
+      "node-editor",
+      "portable",
+      "sdxl",
+      "stable-diffusion",
+      "text-to-image",
+      "video-generation",
+      "windows",
+      "workflow"
+    ],
+    "created_at": "2026-12-02T21:56:28",
+    "updated_at": "2026-12-03T12:31:11"
+  },
+  {
+    "name": "CleanJepa",
+    "full_name": "HappyFox001/CleanJepa",
+    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+    "url": "https://github.com/HappyFox001/CleanJepa",
+    "stars": 204,
+    "daily_stars": 110,
+    "language": "Python",
+    "topics": [
+      "deep-learning",
+      "i-jepa",
+      "jepa",
+      "model-based-rl",
+      "python",
+      "pytorch",
+      "representation-learning",
+      "self-supervised-learning",
+      "v-jepa",
+      "vision-transformer",
+      "world-models"
+    ],
+    "created_at": "2026-11-30T16:35:05",
+    "updated_at": "2026-12-04T01:19:11"
+  },
+  {
+    "name": "dsh-android",
+    "full_name": "bekov001/dsh-android",
+    "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+    "url": "https://github.com/bekov001/dsh-android",
+    "stars": 186,
+    "daily_stars": 0,
+    "language": "Kotlin",
+    "topics": [
+      "ai-agents",
+      "android",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-mobile",
+      "jetpack-compose",
+      "kotlin",
+      "self-hosted"
+    ],
+    "created_at": "2026-11-30T11:47:02",
+    "updated_at": "2026-12-03T09:30:19"
   }
 ]
