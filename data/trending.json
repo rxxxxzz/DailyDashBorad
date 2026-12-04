@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 5164,
-    "daily_stars": 4907,
+    "stars": 6830,
+    "daily_stars": 1666,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,57 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-04T01:20:20"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 5558,
-    "daily_stars": 647,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-04T01:18:50"
-  },
-  {
-    "name": "100x-engineer-skill",
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 3998,
-    "daily_stars": 391,
-    "language": "JavaScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "cursor",
-      "formal-verification"
-    ],
-    "created_at": "2026-11-23T11:06:07",
-    "updated_at": "2026-12-04T01:20:30"
+    "updated_at": "2026-12-04T13:55:58"
   },
   {
     "name": "fast-anything",
     "full_name": "EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 5852,
-    "daily_stars": 318,
+    "stars": 6271,
+    "daily_stars": 419,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -93,15 +51,57 @@
       "typescript"
     ],
     "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-04T01:19:31"
+    "updated_at": "2026-12-04T13:52:37"
+  },
+  {
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "url": "https://github.com/microsoft/FreeHand",
+    "stars": 1504,
+    "daily_stars": 362,
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "created_at": "2026-11-17T09:07:41",
+    "updated_at": "2026-12-04T13:49:16"
+  },
+  {
+    "name": "how-to-train-your-gpt-zh",
+    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "stars": 357,
+    "daily_stars": 316,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "chinese",
+      "deep-learning",
+      "from-scratch",
+      "gpt",
+      "llm",
+      "lora",
+      "pytorch",
+      "transformer",
+      "tutorial"
+    ],
+    "created_at": "2026-12-01T09:45:30",
+    "updated_at": "2026-12-04T13:26:32"
   },
   {
     "name": "opengame",
     "full_name": "nexu-io/opengame",
     "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 5214,
-    "daily_stars": 307,
+    "stars": 5387,
+    "daily_stars": 173,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -126,15 +126,80 @@
       "wechat-minigame"
     ],
     "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-04T01:11:09"
+    "updated_at": "2026-12-04T13:54:03"
+  },
+  {
+    "name": "100x-engineer-skill",
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "stars": 4169,
+    "daily_stars": 171,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "formal-verification"
+    ],
+    "created_at": "2026-11-23T11:06:07",
+    "updated_at": "2026-12-04T13:56:04"
+  },
+  {
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 5702,
+    "daily_stars": 144,
+    "language": "Assembly",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-04T13:49:04"
+  },
+  {
+    "name": "vork",
+    "full_name": "voyager-so/vork",
+    "description": "Headless 3D and VFX engine for agents. Research preview.",
+    "url": "https://github.com/voyager-so/vork",
+    "stars": 2399,
+    "daily_stars": 62,
+    "language": "Rust",
+    "topics": [
+      "3d",
+      "ai-agents",
+      "gpu",
+      "metal",
+      "ray-tracing",
+      "rendering",
+      "rust",
+      "slang",
+      "vfx",
+      "vulkan"
+    ],
+    "created_at": "2026-11-05T22:37:07",
+    "updated_at": "2026-12-04T13:41:47"
   },
   {
     "name": "mobile-agent-testers",
     "full_name": "pierridotite/mobile-agent-testers",
     "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
     "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "stars": 3438,
-    "daily_stars": 237,
+    "stars": 3488,
+    "daily_stars": 50,
     "language": "Python",
     "topics": [
       "accessibility-testing",
@@ -159,60 +224,15 @@
       "ui-testing"
     ],
     "created_at": "2026-11-16T19:11:44",
-    "updated_at": "2026-12-04T00:38:19"
-  },
-  {
-    "name": "lumreels",
-    "full_name": "lumtekvn/lumreels",
-    "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-    "url": "https://github.com/lumtekvn/lumreels",
-    "stars": 480,
-    "daily_stars": 137,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "claude",
-      "mcp",
-      "reels",
-      "short-video",
-      "text-to-video",
-      "video-generation",
-      "vietnamese",
-      "webgl"
-    ],
-    "created_at": "2026-11-27T17:34:40",
-    "updated_at": "2026-12-04T01:08:31"
-  },
-  {
-    "name": "vork",
-    "full_name": "voyager-so/vork",
-    "description": "Headless 3D and VFX engine for agents. Research preview.",
-    "url": "https://github.com/voyager-so/vork",
-    "stars": 2337,
-    "daily_stars": 119,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "ai-agents",
-      "gpu",
-      "metal",
-      "ray-tracing",
-      "rendering",
-      "rust",
-      "slang",
-      "vfx",
-      "vulkan"
-    ],
-    "created_at": "2026-11-05T22:37:07",
-    "updated_at": "2026-12-04T01:13:46"
+    "updated_at": "2026-12-04T13:54:09"
   },
   {
     "name": "CleanJepa",
     "full_name": "HappyFox001/CleanJepa",
     "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
     "url": "https://github.com/HappyFox001/CleanJepa",
-    "stars": 204,
-    "daily_stars": 110,
+    "stars": 251,
+    "daily_stars": 47,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -228,39 +248,6 @@
       "world-models"
     ],
     "created_at": "2026-11-30T16:35:05",
-    "updated_at": "2026-12-04T01:19:11"
-  },
-  {
-    "name": "zapflow",
-    "full_name": "matheusmongarde/zapflow",
-    "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-    "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 321,
-    "daily_stars": 90,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agents",
-      "baileys",
-      "brasil",
-      "chatbot",
-      "claude",
-      "crm",
-      "kanban",
-      "mcp",
-      "nodejs",
-      "open-source",
-      "openai",
-      "pix",
-      "react",
-      "self-hosted",
-      "sqlite",
-      "typescript",
-      "whatsapp",
-      "whatsapp-api",
-      "whatsapp-bot",
-      "whatsapp-crm"
-    ],
-    "created_at": "2026-12-02T01:45:35",
-    "updated_at": "2026-12-04T01:06:20"
+    "updated_at": "2026-12-04T13:24:03"
   }
 ]
