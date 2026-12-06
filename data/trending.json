@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 9873,
-    "daily_stars": 669,
+    "stars": 10735,
+    "daily_stars": 862,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,15 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-06T01:50:27"
+    "updated_at": "2026-12-06T13:49:46"
   },
   {
     "name": "FreeHand",
     "full_name": "microsoft/FreeHand",
     "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
     "url": "https://github.com/microsoft/FreeHand",
-    "stars": 2557,
-    "daily_stars": 295,
+    "stars": 2995,
+    "daily_stars": 438,
     "language": "Python",
     "topics": [
       "agent-harness",
@@ -38,15 +38,15 @@
       "terminal-agent"
     ],
     "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-06T01:44:55"
+    "updated_at": "2026-12-06T13:48:43"
   },
   {
     "name": "mit-institute-free-ai-api",
     "full_name": "rinbayconra1977/mit-institute-free-ai-api",
     "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 1043,
-    "daily_stars": 293,
+    "stars": 1413,
+    "daily_stars": 370,
     "language": null,
     "topics": [
       "ai-api",
@@ -71,15 +71,15 @@
       "opencode"
     ],
     "created_at": "2026-12-04T15:01:52",
-    "updated_at": "2026-12-06T01:49:45"
+    "updated_at": "2026-12-06T13:49:45"
   },
   {
     "name": "blender-ai-mcp-addon",
     "full_name": "okimesem1983/blender-ai-mcp-addon",
     "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1028,
-    "daily_stars": 290,
+    "stars": 1383,
+    "daily_stars": 355,
     "language": null,
     "topics": [
       "ai-agents",
@@ -104,15 +104,15 @@
       "opencode"
     ],
     "created_at": "2026-12-04T15:18:15",
-    "updated_at": "2026-12-06T01:50:04"
+    "updated_at": "2026-12-06T13:48:53"
   },
   {
     "name": "llm.asm",
     "full_name": "alesha-pro/llm.asm",
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
     "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 6132,
-    "daily_stars": 132,
+    "stars": 6269,
+    "daily_stars": 137,
     "language": "Assembly",
     "topics": [
       "assembly",
@@ -127,15 +127,48 @@
       "x86-64"
     ],
     "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-06T01:46:06"
+    "updated_at": "2026-12-06T13:33:34"
+  },
+  {
+    "name": "opengame",
+    "full_name": "nexu-io/opengame",
+    "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+    "url": "https://github.com/nexu-io/opengame",
+    "stars": 5761,
+    "daily_stars": 120,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-game-generator",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "game-development",
+      "game-engine",
+      "indie-game",
+      "local-first",
+      "mcp",
+      "mini-games",
+      "threejs",
+      "unity",
+      "unreal-engine",
+      "vibe-coding",
+      "wechat-minigame"
+    ],
+    "created_at": "2026-11-25T10:35:45",
+    "updated_at": "2026-12-06T13:45:01"
   },
   {
     "name": "mobile-agent-testers",
     "full_name": "pierridotite/mobile-agent-testers",
     "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
     "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "stars": 3701,
-    "daily_stars": 82,
+    "stars": 3805,
+    "daily_stars": 104,
     "language": "Python",
     "topics": [
       "accessibility-testing",
@@ -160,39 +193,15 @@
       "ui-testing"
     ],
     "created_at": "2026-11-16T19:11:44",
-    "updated_at": "2026-12-06T01:45:58"
-  },
-  {
-    "name": "CleanJepa",
-    "full_name": "HappyFox001/CleanJepa",
-    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-    "url": "https://github.com/HappyFox001/CleanJepa",
-    "stars": 423,
-    "daily_stars": 59,
-    "language": "Python",
-    "topics": [
-      "deep-learning",
-      "i-jepa",
-      "jepa",
-      "model-based-rl",
-      "python",
-      "pytorch",
-      "representation-learning",
-      "self-supervised-learning",
-      "v-jepa",
-      "vision-transformer",
-      "world-models"
-    ],
-    "created_at": "2026-11-30T16:35:05",
-    "updated_at": "2026-12-06T01:50:39"
+    "updated_at": "2026-12-06T13:22:50"
   },
   {
     "name": "fast-anything",
     "full_name": "EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 6660,
-    "daily_stars": 43,
+    "stars": 6762,
+    "daily_stars": 102,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -217,15 +226,15 @@
       "typescript"
     ],
     "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-06T01:14:39"
+    "updated_at": "2026-12-06T13:46:29"
   },
   {
     "name": "100x-engineer-skill",
     "full_name": "DeadInternetStudios/100x-engineer-skill",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 4489,
-    "daily_stars": 42,
+    "stars": 4590,
+    "daily_stars": 101,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -236,33 +245,39 @@
       "formal-verification"
     ],
     "created_at": "2026-11-23T11:06:07",
-    "updated_at": "2026-12-06T01:37:46"
+    "updated_at": "2026-12-06T13:40:59"
   },
   {
-    "name": "cybedefend",
-    "full_name": "CybeDefend/cybedefend",
-    "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
-    "url": "https://github.com/CybeDefend/cybedefend",
-    "stars": 333,
-    "daily_stars": 29,
+    "name": "sessionly",
+    "full_name": "KIvanow/sessionly",
+    "description": "Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they did, what it cost, what survived.",
+    "url": "https://github.com/KIvanow/sessionly",
+    "stars": 277,
+    "daily_stars": 89,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
-      "appsec",
-      "aspm",
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "codex",
       "coding-agents",
-      "devsecops",
-      "mcp",
-      "open-source",
-      "sarif",
-      "sast",
-      "sca",
-      "secrets-detection",
-      "security",
+      "cost-tracking",
+      "cursor",
+      "developer-tools",
+      "devtools",
+      "github-actions",
+      "grok",
+      "llm",
+      "llm-cost",
+      "local-first",
+      "observability",
+      "privacy",
+      "rust",
       "self-hosted",
-      "snyk-alternative"
+      "sqlite"
     ],
-    "created_at": "2026-11-23T15:36:06",
-    "updated_at": "2026-12-06T01:46:15"
+    "created_at": "2026-11-13T16:40:16",
+    "updated_at": "2026-12-06T13:08:43"
   }
 ]
