@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 11830,
-    "daily_stars": 683,
+    "stars": 12839,
+    "daily_stars": 1009,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,48 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-07T08:46:09"
-  },
-  {
-    "name": "blender-ai-mcp-addon",
-    "full_name": "okimesem1983/blender-ai-mcp-addon",
-    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1580,
-    "daily_stars": 6,
-    "language": null,
-    "topics": [
-      "ai-agents",
-      "ai-assistant",
-      "blender",
-      "blender-addon",
-      "blender-ai",
-      "blender-automation",
-      "blender-mcp",
-      "blender-plugin",
-      "blender-scripting",
-      "bpy",
-      "chatgpt",
-      "claude",
-      "gemini",
-      "llm",
-      "mcp",
-      "mcp-for-blender",
-      "mcp-server",
-      "model-context-protocol",
-      "ollama",
-      "opencode"
-    ],
-    "created_at": "2026-12-04T15:18:15",
-    "updated_at": "2026-12-07T05:16:25"
+    "updated_at": "2026-12-08T02:26:54"
   },
   {
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 1315,
-    "daily_stars": 718,
+    "stars": 2514,
+    "daily_stars": 1199,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -74,47 +41,43 @@
       "rl-environment"
     ],
     "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-07T08:45:20"
+    "updated_at": "2026-12-08T02:26:41"
   },
   {
-    "name": "unprompted",
-    "full_name": "mocasus/unprompted",
-    "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-    "url": "https://github.com/mocasus/unprompted",
-    "stars": 704,
-    "daily_stars": 6,
-    "language": "JavaScript",
+    "name": "rust-blender-mcp",
+    "full_name": "EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "stars": 771,
+    "daily_stars": 423,
+    "language": "Rust",
     "topics": [
-      "accessibility",
-      "agent-skills",
+      "3d",
+      "3d-modeling",
       "ai-agents",
-      "anti-slop",
-      "antigravity",
+      "blender",
+      "blender-addon",
+      "claude",
       "claude-code",
-      "codex",
-      "cursor",
-      "cursor-rules",
-      "design-system",
-      "design-tokens",
-      "hermes-agent",
+      "gamedev",
+      "llm",
+      "mcp",
       "mcp-server",
-      "openclaw",
-      "shadcn-ui",
-      "tailwindcss",
-      "ui-design",
-      "wcag",
-      "web-design"
+      "model-context-protocol",
+      "pyo3",
+      "rendering",
+      "rust"
     ],
-    "created_at": "2026-11-29T15:09:21",
-    "updated_at": "2026-12-07T08:01:30"
+    "created_at": "2026-12-03T19:33:16",
+    "updated_at": "2026-12-08T02:16:40"
   },
   {
     "name": "how-to-train-your-gpt-zh",
     "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
     "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 517,
-    "daily_stars": 63,
+    "stars": 567,
+    "daily_stars": 50,
     "language": "Jupyter Notebook",
     "topics": [
       "chinese",
@@ -128,15 +91,15 @@
       "tutorial"
     ],
     "created_at": "2026-12-01T09:45:30",
-    "updated_at": "2026-12-07T08:40:23"
+    "updated_at": "2026-12-08T02:14:23"
   },
   {
     "name": "CleanJepa",
     "full_name": "HappyFox001/CleanJepa",
     "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
     "url": "https://github.com/HappyFox001/CleanJepa",
-    "stars": 446,
-    "daily_stars": 4,
+    "stars": 451,
+    "daily_stars": 5,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -152,15 +115,15 @@
       "world-models"
     ],
     "created_at": "2026-11-30T16:35:05",
-    "updated_at": "2026-12-07T06:53:06"
+    "updated_at": "2026-12-08T01:34:38"
   },
   {
     "name": "zapflow",
     "full_name": "matheusmongarde/zapflow",
     "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 410,
-    "daily_stars": 9,
+    "stars": 437,
+    "daily_stars": 27,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -185,35 +148,7 @@
       "whatsapp-crm"
     ],
     "created_at": "2026-12-02T01:45:35",
-    "updated_at": "2026-12-07T05:25:35"
-  },
-  {
-    "name": "rust-blender-mcp",
-    "full_name": "EL4CTEO/rust-blender-mcp",
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 348,
-    "daily_stars": 167,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "3d-modeling",
-      "ai-agents",
-      "blender",
-      "blender-addon",
-      "claude",
-      "claude-code",
-      "gamedev",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "pyo3",
-      "rendering",
-      "rust"
-    ],
-    "created_at": "2026-12-03T19:33:16",
-    "updated_at": "2026-12-07T08:46:22"
+    "updated_at": "2026-12-08T02:13:20"
   },
   {
     "name": "jastxmarket",
@@ -221,7 +156,7 @@
     "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
     "url": "https://github.com/nazribenla/jastxmarket",
     "stars": 220,
-    "daily_stars": 1,
+    "daily_stars": 0,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -244,12 +179,63 @@
     "updated_at": "2026-12-07T05:10:40"
   },
   {
+    "name": "nanolize",
+    "full_name": "NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "url": "https://github.com/NVlabs/nanolize",
+    "stars": 219,
+    "daily_stars": 0,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "llm",
+      "mcp",
+      "token-efficiency"
+    ],
+    "created_at": "2026-12-04T16:03:58",
+    "updated_at": "2026-12-08T02:26:00"
+  },
+  {
+    "name": "designtaste",
+    "full_name": "ethanplusai/designtaste",
+    "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+    "url": "https://github.com/ethanplusai/designtaste",
+    "stars": 209,
+    "daily_stars": 39,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "curated-list",
+      "cursor",
+      "design-gallery",
+      "design-inspiration",
+      "design-systems",
+      "design-taste",
+      "frontend",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "moodboard",
+      "open-source",
+      "ui-design",
+      "web-design"
+    ],
+    "created_at": "2026-12-03T08:39:35",
+    "updated_at": "2026-12-08T02:03:28"
+  },
+  {
     "name": "ComfyUI",
     "full_name": "PrivateInverter/ComfyUI",
     "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
     "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 208,
-    "daily_stars": 0,
+    "stars": 205,
+    "daily_stars": -3,
     "language": null,
     "topics": [
       "ai",
@@ -274,6 +260,6 @@
       "workflow"
     ],
     "created_at": "2026-12-02T21:56:28",
-    "updated_at": "2026-12-06T17:35:27"
+    "updated_at": "2026-12-07T16:10:36"
   }
 ]
