@@ -4,8 +4,8 @@
     "full_name": "microsoft/FreeHand",
     "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
     "url": "https://github.com/microsoft/FreeHand",
-    "stars": 6067,
-    "daily_stars": 1940,
+    "stars": 7527,
+    "daily_stars": 1460,
     "language": "Python",
     "topics": [
       "agent-harness",
@@ -17,15 +17,15 @@
       "terminal-agent"
     ],
     "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-08T02:26:09"
+    "updated_at": "2026-12-08T15:47:00"
   },
   {
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2514,
-    "daily_stars": 1199,
+    "stars": 3386,
+    "daily_stars": 872,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -40,15 +40,15 @@
       "rl-environment"
     ],
     "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-08T02:26:41"
+    "updated_at": "2026-12-08T15:46:30"
   },
   {
     "name": "forma",
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 12839,
-    "daily_stars": 1009,
+    "stars": 13589,
+    "daily_stars": 750,
     "language": "Rust",
     "topics": [
       "3d",
@@ -61,15 +61,34 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-08T02:26:54"
+    "updated_at": "2026-12-08T15:47:12"
+  },
+  {
+    "name": "100x-engineer-skill",
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "stars": 5510,
+    "daily_stars": 221,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "formal-verification"
+    ],
+    "created_at": "2026-11-23T11:06:07",
+    "updated_at": "2026-12-08T15:45:21"
   },
   {
     "name": "rust-blender-mcp",
     "full_name": "EL4CTEO/rust-blender-mcp",
     "description": "Blender MCP, in Rust. 20x faster tool calls.",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 771,
-    "daily_stars": 423,
+    "stars": 940,
+    "daily_stars": 169,
     "language": "Rust",
     "topics": [
       "3d",
@@ -89,34 +108,15 @@
       "rust"
     ],
     "created_at": "2026-12-03T19:33:16",
-    "updated_at": "2026-12-08T02:16:40"
-  },
-  {
-    "name": "100x-engineer-skill",
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 5289,
-    "daily_stars": 309,
-    "language": "JavaScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "cursor",
-      "formal-verification"
-    ],
-    "created_at": "2026-11-23T11:06:07",
-    "updated_at": "2026-12-08T02:23:22"
+    "updated_at": "2026-12-08T15:45:15"
   },
   {
     "name": "opengame",
     "full_name": "nexu-io/opengame",
     "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 6061,
-    "daily_stars": 127,
+    "stars": 6223,
+    "daily_stars": 162,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -141,15 +141,35 @@
       "wechat-minigame"
     ],
     "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-08T02:22:30"
+    "updated_at": "2026-12-08T15:44:15"
+  },
+  {
+    "name": "nanolize",
+    "full_name": "NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "url": "https://github.com/NVlabs/nanolize",
+    "stars": 365,
+    "daily_stars": 146,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "llm",
+      "mcp",
+      "token-efficiency"
+    ],
+    "created_at": "2026-12-04T16:03:58",
+    "updated_at": "2026-12-08T15:41:26"
   },
   {
     "name": "open-artifact",
     "full_name": "JimLiu/open-artifact",
     "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
     "url": "https://github.com/JimLiu/open-artifact",
-    "stars": 1198,
-    "daily_stars": 115,
+    "stars": 1318,
+    "daily_stars": 120,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -170,15 +190,15 @@
       "mcp-apps"
     ],
     "created_at": "2026-11-17T02:25:25",
-    "updated_at": "2026-12-08T02:09:28"
+    "updated_at": "2026-12-08T15:31:45"
   },
   {
     "name": "llm.asm",
     "full_name": "alesha-pro/llm.asm",
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
     "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 6585,
-    "daily_stars": 110,
+    "stars": 6693,
+    "daily_stars": 108,
     "language": "Assembly",
     "topics": [
       "assembly",
@@ -193,72 +213,35 @@
       "x86-64"
     ],
     "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-08T02:21:00"
+    "updated_at": "2026-12-08T15:43:03"
   },
   {
-    "name": "fast-anything",
-    "full_name": "EL4CTEO/fast-anything",
-    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-    "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 6962,
-    "daily_stars": 88,
+    "name": "clipy",
+    "full_name": "clipy-recorder/clipy",
+    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "stars": 2197,
+    "daily_stars": 80,
     "language": "Rust",
     "topics": [
-      "agent-skills",
+      "agent-readable",
       "ai-agents",
+      "arec",
       "claude-code",
-      "claude-code-plugin",
       "codex",
-      "developer-tools",
-      "ffi",
-      "mcp",
-      "mcp-server",
-      "napi-rs",
-      "nodejs",
-      "optimization",
-      "performance",
-      "profiler",
-      "pyo3",
-      "python",
-      "rewrite-it-in-rust",
-      "ruby",
+      "cursor",
+      "local-first",
+      "macos",
+      "privacy",
       "rust",
-      "typescript"
+      "screen-recorder",
+      "screen-recording",
+      "tauri",
+      "transcription",
+      "typescript",
+      "windows"
     ],
-    "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-08T01:59:48"
-  },
-  {
-    "name": "mobile-agent-testers",
-    "full_name": "pierridotite/mobile-agent-testers",
-    "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-    "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "stars": 3993,
-    "daily_stars": 88,
-    "language": "Python",
-    "topics": [
-      "accessibility-testing",
-      "ai-agents",
-      "ai-testing",
-      "android",
-      "android-emulator",
-      "claude",
-      "claude-code",
-      "e2e-testing",
-      "exploratory-testing",
-      "expo",
-      "flutter",
-      "github-actions",
-      "ios",
-      "ios-simulator",
-      "llm",
-      "mobile-testing",
-      "qa",
-      "react-native",
-      "test-automation",
-      "ui-testing"
-    ],
-    "created_at": "2026-11-16T19:11:44",
-    "updated_at": "2026-12-08T02:17:58"
+    "created_at": "2026-11-22T16:08:49",
+    "updated_at": "2026-12-08T15:37:01"
   }
 ]
