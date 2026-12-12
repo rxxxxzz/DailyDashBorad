@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 18515,
-    "daily_stars": 817,
+    "stars": 19257,
+    "daily_stars": 742,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,15 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-12T01:46:00"
+    "updated_at": "2026-12-12T19:56:32"
   },
   {
     "name": "FreeHand",
     "full_name": "microsoft/FreeHand",
     "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
     "url": "https://github.com/microsoft/FreeHand",
-    "stars": 10501,
-    "daily_stars": 569,
+    "stars": 10883,
+    "daily_stars": 382,
     "language": "Python",
     "topics": [
       "agent-harness",
@@ -38,15 +38,15 @@
       "terminal-agent"
     ],
     "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-12T01:41:44"
+    "updated_at": "2026-12-12T19:55:44"
   },
   {
     "name": "open-factory-spec",
     "full_name": "warpdotdev/open-factory-spec",
     "description": "Open Factory Spec is an open, declarative specification for building software factories.",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 700,
-    "daily_stars": 426,
+    "stars": 1021,
+    "daily_stars": 321,
     "language": null,
     "topics": [
       "agentic-ai",
@@ -58,15 +58,15 @@
       "software-factory"
     ],
     "created_at": "2026-12-09T22:12:08",
-    "updated_at": "2026-12-12T01:37:24"
+    "updated_at": "2026-12-12T19:55:10"
   },
   {
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6231,
-    "daily_stars": 300,
+    "stars": 6457,
+    "daily_stars": 226,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -81,15 +81,42 @@
       "rl-environment"
     ],
     "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-12T01:45:29"
+    "updated_at": "2026-12-12T19:57:16"
+  },
+  {
+    "name": "sleepytoken",
+    "full_name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 1051,
+    "daily_stars": 114,
+    "language": "Rust",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini-cli",
+      "grok",
+      "llm",
+      "overnight",
+      "productivity",
+      "rust",
+      "tokens"
+    ],
+    "created_at": "2026-12-08T11:07:44",
+    "updated_at": "2026-12-12T19:26:26"
   },
   {
     "name": "clipy",
     "full_name": "clipy-recorder/clipy",
     "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
     "url": "https://github.com/clipy-recorder/clipy",
-    "stars": 2540,
-    "daily_stars": 209,
+    "stars": 2631,
+    "daily_stars": 91,
     "language": "Rust",
     "topics": [
       "agent-readable",
@@ -110,96 +137,37 @@
       "windows"
     ],
     "created_at": "2026-11-22T16:08:49",
-    "updated_at": "2026-12-12T01:23:19"
+    "updated_at": "2026-12-12T19:33:05"
   },
   {
-    "name": "sleepytoken",
-    "full_name": "erkamyaman/sleepytoken",
-    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 937,
-    "daily_stars": 179,
-    "language": "Rust",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "automation",
-      "claude-code",
-      "cli",
-      "codex",
-      "coding-agents",
-      "gemini-cli",
-      "grok",
-      "llm",
-      "overnight",
-      "productivity",
-      "rust",
-      "tokens"
-    ],
-    "created_at": "2026-12-08T11:07:44",
-    "updated_at": "2026-12-12T01:18:06"
-  },
-  {
-    "name": "rust-blender-mcp",
-    "full_name": "EL4CTEO/rust-blender-mcp",
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1330,
-    "daily_stars": 102,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "3d-modeling",
-      "ai-agents",
-      "blender",
-      "blender-addon",
-      "claude",
-      "claude-code",
-      "gamedev",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "pyo3",
-      "rendering",
-      "rust"
-    ],
-    "created_at": "2026-12-03T19:33:16",
-    "updated_at": "2026-12-12T01:16:53"
-  },
-  {
-    "name": "auralis",
-    "full_name": "frenchmarcel/auralis",
-    "description": "Hybrid auralization engine for room acoustics: GPU wave solver (FDTD) + ray tracing, binaural rendering, validated on BRAS",
-    "url": "https://github.com/frenchmarcel/auralis",
-    "stars": 106,
-    "daily_stars": 101,
+    "name": "GemBridge",
+    "full_name": "mingzi206-gh/GemBridge",
+    "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+    "url": "https://github.com/mingzi206-gh/GemBridge",
+    "stars": 470,
+    "daily_stars": 82,
     "language": "Python",
     "topics": [
-      "acoustics",
-      "ambisonics",
-      "audio",
-      "auralization-engine",
-      "binaural",
-      "cuda",
-      "fdtd",
-      "machine-learning",
-      "python",
-      "raytracing",
-      "room-acoustics",
-      "simulation",
-      "spatial-audio"
+      "ai-agents",
+      "antigravity",
+      "developer-tools",
+      "gemini",
+      "mcp",
+      "oauth2",
+      "sqlite",
+      "tailscale",
+      "tailscale-funnel"
     ],
-    "created_at": "2026-11-25T15:05:16",
-    "updated_at": "2026-12-11T12:26:44"
+    "created_at": "2026-12-06T10:15:39",
+    "updated_at": "2026-12-12T19:23:14"
   },
   {
     "name": "opengame",
     "full_name": "nexu-io/opengame",
     "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 6711,
-    "daily_stars": 77,
+    "stars": 6768,
+    "daily_stars": 57,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -224,26 +192,62 @@
       "wechat-minigame"
     ],
     "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-12T01:23:54"
+    "updated_at": "2026-12-12T19:55:32"
   },
   {
-    "name": "nanolize",
-    "full_name": "NVlabs/nanolize",
-    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-    "url": "https://github.com/NVlabs/nanolize",
-    "stars": 964,
-    "daily_stars": 65,
-    "language": "Python",
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 7114,
+    "daily_stars": 55,
+    "language": "Assembly",
     "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-12T19:55:53"
+  },
+  {
+    "name": "fast-anything",
+    "full_name": "EL4CTEO/fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "stars": 7337,
+    "daily_stars": 53,
+    "language": "Rust",
+    "topics": [
+      "agent-skills",
       "ai-agents",
       "claude-code",
+      "claude-code-plugin",
       "codex",
-      "coding-agents",
-      "llm",
+      "developer-tools",
+      "ffi",
       "mcp",
-      "token-efficiency"
+      "mcp-server",
+      "napi-rs",
+      "nodejs",
+      "optimization",
+      "performance",
+      "profiler",
+      "pyo3",
+      "python",
+      "rewrite-it-in-rust",
+      "ruby",
+      "rust",
+      "typescript"
     ],
-    "created_at": "2026-12-04T16:03:58",
-    "updated_at": "2026-12-12T01:22:32"
+    "created_at": "2026-11-21T14:40:27",
+    "updated_at": "2026-12-12T18:21:14"
   }
 ]
