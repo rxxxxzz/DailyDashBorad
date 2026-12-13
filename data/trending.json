@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 19257,
-    "daily_stars": 742,
+    "stars": 21272,
+    "daily_stars": 2015,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,55 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-12T19:56:32"
-  },
-  {
-    "name": "FreeHand",
-    "full_name": "microsoft/FreeHand",
-    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-    "url": "https://github.com/microsoft/FreeHand",
-    "stars": 10883,
-    "daily_stars": 382,
-    "language": "Python",
-    "topics": [
-      "agent-harness",
-      "agentopt",
-      "ai-agents",
-      "cli",
-      "coding-agent",
-      "llm-agents",
-      "terminal-agent"
-    ],
-    "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-12T19:55:44"
-  },
-  {
-    "name": "open-factory-spec",
-    "full_name": "warpdotdev/open-factory-spec",
-    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1021,
-    "daily_stars": 321,
-    "language": null,
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "coding-agents",
-      "developer-tools",
-      "factories-as-code",
-      "open-specification",
-      "software-factory"
-    ],
-    "created_at": "2026-12-09T22:12:08",
-    "updated_at": "2026-12-12T19:55:10"
+    "updated_at": "2026-12-13T08:48:58"
   },
   {
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6457,
-    "daily_stars": 226,
+    "stars": 6694,
+    "daily_stars": 237,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -81,15 +41,132 @@
       "rl-environment"
     ],
     "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-12T19:57:16"
+    "updated_at": "2026-12-13T08:48:06"
+  },
+  {
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "url": "https://github.com/microsoft/FreeHand",
+    "stars": 11091,
+    "daily_stars": 208,
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "created_at": "2026-11-17T09:07:41",
+    "updated_at": "2026-12-13T08:48:00"
+  },
+  {
+    "name": "open-factory-spec",
+    "full_name": "warpdotdev/open-factory-spec",
+    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "url": "https://github.com/warpdotdev/open-factory-spec",
+    "stars": 1132,
+    "daily_stars": 111,
+    "language": null,
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "coding-agents",
+      "developer-tools",
+      "factories-as-code",
+      "open-specification",
+      "software-factory"
+    ],
+    "created_at": "2026-12-09T22:12:08",
+    "updated_at": "2026-12-13T08:31:48"
+  },
+  {
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 7224,
+    "daily_stars": 110,
+    "language": "Assembly",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-13T08:35:34"
+  },
+  {
+    "name": "ontology-anything",
+    "full_name": "gogoymh/ontology-anything",
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "stars": 434,
+    "daily_stars": 105,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "entity-extraction",
+      "grpc",
+      "information-extraction",
+      "json-ld",
+      "knowledge-graph",
+      "llm",
+      "mcp",
+      "multimodal",
+      "ontology",
+      "rag",
+      "rust",
+      "yuniverse"
+    ],
+    "created_at": "2026-12-06T03:33:08",
+    "updated_at": "2026-12-13T08:47:37"
+  },
+  {
+    "name": "Intelligent-Model-Router",
+    "full_name": "sherwinvishesh/Intelligent-Model-Router",
+    "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+    "stars": 578,
+    "daily_stars": 81,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cost-optimization",
+      "developer-tools",
+      "llm",
+      "llm-router",
+      "llmops",
+      "model-routing",
+      "modernbert",
+      "openai",
+      "prompt-classification",
+      "python"
+    ],
+    "created_at": "2026-11-25T20:49:21",
+    "updated_at": "2026-12-13T08:42:09"
   },
   {
     "name": "sleepytoken",
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1051,
-    "daily_stars": 114,
+    "stars": 1111,
+    "daily_stars": 60,
     "language": "Rust",
     "topics": [
       "ai",
@@ -108,122 +185,15 @@
       "tokens"
     ],
     "created_at": "2026-12-08T11:07:44",
-    "updated_at": "2026-12-12T19:26:26"
-  },
-  {
-    "name": "clipy",
-    "full_name": "clipy-recorder/clipy",
-    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-    "url": "https://github.com/clipy-recorder/clipy",
-    "stars": 2631,
-    "daily_stars": 91,
-    "language": "Rust",
-    "topics": [
-      "agent-readable",
-      "ai-agents",
-      "arec",
-      "claude-code",
-      "codex",
-      "cursor",
-      "local-first",
-      "macos",
-      "privacy",
-      "rust",
-      "screen-recorder",
-      "screen-recording",
-      "tauri",
-      "transcription",
-      "typescript",
-      "windows"
-    ],
-    "created_at": "2026-11-22T16:08:49",
-    "updated_at": "2026-12-12T19:33:05"
-  },
-  {
-    "name": "GemBridge",
-    "full_name": "mingzi206-gh/GemBridge",
-    "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-    "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 470,
-    "daily_stars": 82,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "antigravity",
-      "developer-tools",
-      "gemini",
-      "mcp",
-      "oauth2",
-      "sqlite",
-      "tailscale",
-      "tailscale-funnel"
-    ],
-    "created_at": "2026-12-06T10:15:39",
-    "updated_at": "2026-12-12T19:23:14"
-  },
-  {
-    "name": "opengame",
-    "full_name": "nexu-io/opengame",
-    "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "url": "https://github.com/nexu-io/opengame",
-    "stars": 6768,
-    "daily_stars": 57,
-    "language": "TypeScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "ai-game-generator",
-      "claude-code",
-      "codex",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "game-development",
-      "game-engine",
-      "indie-game",
-      "local-first",
-      "mcp",
-      "mini-games",
-      "threejs",
-      "unity",
-      "unreal-engine",
-      "vibe-coding",
-      "wechat-minigame"
-    ],
-    "created_at": "2026-11-25T10:35:45",
-    "updated_at": "2026-12-12T19:55:32"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 7114,
-    "daily_stars": 55,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-12T19:55:53"
+    "updated_at": "2026-12-13T08:48:21"
   },
   {
     "name": "fast-anything",
     "full_name": "EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 7337,
-    "daily_stars": 53,
+    "stars": 7392,
+    "daily_stars": 55,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -248,6 +218,26 @@
       "typescript"
     ],
     "created_at": "2026-11-21T14:40:27",
-    "updated_at": "2026-12-12T18:21:14"
+    "updated_at": "2026-12-13T08:48:05"
+  },
+  {
+    "name": "infinitary-apps",
+    "full_name": "infinitary-labs/infinitary-apps",
+    "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
+    "stars": 1002,
+    "daily_stars": 40,
+    "language": "TypeScript",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude",
+      "codex",
+      "desktop-app",
+      "multi-agent",
+      "open-source"
+    ],
+    "created_at": "2026-11-19T16:28:22",
+    "updated_at": "2026-12-13T08:07:33"
   }
 ]
