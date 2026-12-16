@@ -4,8 +4,8 @@
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 28058,
-    "daily_stars": 2035,
+    "stars": 29060,
+    "daily_stars": 1002,
     "language": "Rust",
     "topics": [
       "3d",
@@ -18,15 +18,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-15T19:43:44"
+    "updated_at": "2026-12-16T09:16:59"
   },
   {
     "name": "popost",
     "full_name": "PopostAI/popost",
     "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
     "url": "https://github.com/PopostAI/popost",
-    "stars": 1076,
-    "daily_stars": 773,
+    "stars": 1775,
+    "daily_stars": 699,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -51,36 +51,41 @@
       "youtube"
     ],
     "created_at": "2026-11-19T07:20:33",
-    "updated_at": "2026-12-15T19:24:41"
+    "updated_at": "2026-12-16T09:16:22"
   },
   {
-    "name": "grad",
-    "full_name": "Gradiated/grad",
-    "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-    "url": "https://github.com/Gradiated/grad",
-    "stars": 982,
-    "daily_stars": 580,
-    "language": "TypeScript",
+    "name": "ontology-anything",
+    "full_name": "gogoymh/ontology-anything",
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "stars": 956,
+    "daily_stars": 249,
+    "language": "Rust",
     "topics": [
-      "ai",
-      "fine-tuning",
+      "ai-agents",
+      "entity-extraction",
+      "grpc",
+      "information-extraction",
+      "json-ld",
+      "knowledge-graph",
       "llm",
-      "lora",
-      "machine-learning",
-      "mlops",
-      "post-training",
-      "training"
+      "mcp",
+      "multimodal",
+      "ontology",
+      "rag",
+      "rust",
+      "yuniverse"
     ],
-    "created_at": "2026-11-26T23:13:51",
-    "updated_at": "2026-12-15T19:39:46"
+    "created_at": "2026-12-06T03:33:08",
+    "updated_at": "2026-12-16T09:11:55"
   },
   {
     "name": "omega",
     "full_name": "future-agi/omega",
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "url": "https://github.com/future-agi/omega",
-    "stars": 834,
-    "daily_stars": 488,
+    "stars": 1051,
+    "daily_stars": 217,
     "language": "TypeScript",
     "topics": [
       "agent-framework",
@@ -93,83 +98,15 @@
       "typescript"
     ],
     "created_at": "2026-12-10T07:24:56",
-    "updated_at": "2026-12-15T19:44:29"
-  },
-  {
-    "name": "FreeHand",
-    "full_name": "microsoft/FreeHand",
-    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-    "url": "https://github.com/microsoft/FreeHand",
-    "stars": 12220,
-    "daily_stars": 462,
-    "language": "Python",
-    "topics": [
-      "agent-harness",
-      "agentopt",
-      "ai-agents",
-      "cli",
-      "coding-agent",
-      "llm-agents",
-      "terminal-agent"
-    ],
-    "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-15T19:44:51"
-  },
-  {
-    "name": "keytremor",
-    "full_name": "ds-kimi/keytremor",
-    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "stars": 466,
-    "daily_stars": 441,
-    "language": "Python",
-    "topics": [
-      "accelerometer",
-      "apple-silicon",
-      "gyroscope",
-      "keystroke-inference",
-      "macbook",
-      "machine-learning",
-      "macos",
-      "privacy",
-      "pytorch",
-      "security-research",
-      "side-channel",
-      "swift"
-    ],
-    "created_at": "2026-12-14T05:09:41",
-    "updated_at": "2026-12-15T19:42:54"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 8507,
-    "daily_stars": 370,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-15T19:34:02"
+    "updated_at": "2026-12-16T09:09:27"
   },
   {
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 7717,
-    "daily_stars": 364,
+    "stars": 7932,
+    "daily_stars": 215,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -184,52 +121,125 @@
       "rl-environment"
     ],
     "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-15T19:38:48"
+    "updated_at": "2026-12-16T09:08:09"
   },
   {
-    "name": "owlr-ai",
-    "full_name": "JJordan0C/owlr-ai",
-    "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
-    "url": "https://github.com/JJordan0C/owlr-ai",
-    "stars": 557,
-    "daily_stars": 340,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "ai-coding",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "developer-tools",
-      "rust",
-      "vscode",
-      "vscode-extension"
-    ],
-    "created_at": "2026-12-07T18:09:18",
-    "updated_at": "2026-12-15T19:44:50"
-  },
-  {
-    "name": "CleanJepa",
-    "full_name": "HappyFox001/CleanJepa",
-    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-    "url": "https://github.com/HappyFox001/CleanJepa",
-    "stars": 620,
-    "daily_stars": 285,
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "url": "https://github.com/microsoft/FreeHand",
+    "stars": 12418,
+    "daily_stars": 198,
     "language": "Python",
     "topics": [
-      "deep-learning",
-      "i-jepa",
-      "jepa",
-      "model-based-rl",
-      "python",
-      "pytorch",
-      "representation-learning",
-      "self-supervised-learning",
-      "v-jepa",
-      "vision-transformer",
-      "world-models"
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
     ],
-    "created_at": "2026-11-30T16:35:05",
-    "updated_at": "2026-12-15T19:01:21"
+    "created_at": "2026-11-17T09:07:41",
+    "updated_at": "2026-12-16T09:11:20"
+  },
+  {
+    "name": "grad",
+    "full_name": "Gradiated/grad",
+    "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+    "url": "https://github.com/Gradiated/grad",
+    "stars": 1152,
+    "daily_stars": 170,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "fine-tuning",
+      "llm",
+      "lora",
+      "machine-learning",
+      "mlops",
+      "post-training",
+      "training"
+    ],
+    "created_at": "2026-11-26T23:13:51",
+    "updated_at": "2026-12-16T09:15:55"
+  },
+  {
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 8634,
+    "daily_stars": 127,
+    "language": "Assembly",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-16T09:15:54"
+  },
+  {
+    "name": "pdfctx",
+    "full_name": "StanislavV01/pdfctx",
+    "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+    "url": "https://github.com/StanislavV01/pdfctx",
+    "stars": 554,
+    "daily_stars": 116,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai-agents",
+      "claude",
+      "document-retrieval",
+      "fastapi",
+      "financebench",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "nextjs",
+      "pdf",
+      "python",
+      "rag",
+      "retrieval",
+      "sqlite"
+    ],
+    "created_at": "2026-11-27T01:20:32",
+    "updated_at": "2026-12-16T09:12:24"
+  },
+  {
+    "name": "sleepytoken",
+    "full_name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 1898,
+    "daily_stars": 109,
+    "language": "Rust",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini-cli",
+      "grok",
+      "llm",
+      "overnight",
+      "productivity",
+      "rust",
+      "tokens"
+    ],
+    "created_at": "2026-12-08T11:07:44",
+    "updated_at": "2026-12-16T09:15:49"
   }
 ]
