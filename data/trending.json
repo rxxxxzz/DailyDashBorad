@@ -1,32 +1,11 @@
 [
   {
-    "name": "forma",
-    "full_name": "wrong-nebula/forma",
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "url": "https://github.com/wrong-nebula/forma",
-    "stars": 29060,
-    "daily_stars": 1002,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "3mf",
-      "ai-agents",
-      "cad",
-      "gltf",
-      "mcp",
-      "rust",
-      "step"
-    ],
-    "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-16T09:16:59"
-  },
-  {
     "name": "popost",
     "full_name": "PopostAI/popost",
     "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
     "url": "https://github.com/PopostAI/popost",
-    "stars": 1775,
-    "daily_stars": 699,
+    "stars": 2689,
+    "daily_stars": 914,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -51,15 +30,117 @@
       "youtube"
     ],
     "created_at": "2026-11-19T07:20:33",
-    "updated_at": "2026-12-16T09:16:22"
+    "updated_at": "2026-12-16T21:18:30"
+  },
+  {
+    "name": "forma",
+    "full_name": "wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "url": "https://github.com/wrong-nebula/forma",
+    "stars": 29835,
+    "daily_stars": 775,
+    "language": "Rust",
+    "topics": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf",
+      "mcp",
+      "rust",
+      "step"
+    ],
+    "created_at": "2026-12-02T18:09:07",
+    "updated_at": "2026-12-16T21:17:03"
+  },
+  {
+    "name": "omega",
+    "full_name": "future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "url": "https://github.com/future-agi/omega",
+    "stars": 1441,
+    "daily_stars": 390,
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "multi-agent",
+      "open-source",
+      "python",
+      "typescript"
+    ],
+    "created_at": "2026-12-10T07:24:56",
+    "updated_at": "2026-12-16T21:17:03"
+  },
+  {
+    "name": "grad",
+    "full_name": "Gradiated/grad",
+    "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+    "url": "https://github.com/Gradiated/grad",
+    "stars": 1300,
+    "daily_stars": 148,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "fine-tuning",
+      "llm",
+      "lora",
+      "machine-learning",
+      "mlops",
+      "post-training",
+      "training"
+    ],
+    "created_at": "2026-11-26T23:13:51",
+    "updated_at": "2026-12-16T21:16:30"
+  },
+  {
+    "name": "FreeHand",
+    "full_name": "microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "url": "https://github.com/microsoft/FreeHand",
+    "stars": 12563,
+    "daily_stars": 145,
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "created_at": "2026-11-17T09:07:41",
+    "updated_at": "2026-12-16T21:13:45"
+  },
+  {
+    "name": "AutoFA",
+    "full_name": "NVIDIA/AutoFA",
+    "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
+    "url": "https://github.com/NVIDIA/AutoFA",
+    "stars": 246,
+    "daily_stars": 124,
+    "language": "Python",
+    "topics": [
+      "agent-traces",
+      "ai-agents",
+      "evaluation",
+      "failure-analysis",
+      "llm-evaluation",
+      "python"
+    ],
+    "created_at": "2026-11-17T11:50:56",
+    "updated_at": "2026-12-16T21:17:28"
   },
   {
     "name": "ontology-anything",
     "full_name": "gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
     "url": "https://github.com/gogoymh/ontology-anything",
-    "stars": 956,
-    "daily_stars": 249,
+    "stars": 1074,
+    "daily_stars": 118,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -77,123 +158,42 @@
       "yuniverse"
     ],
     "created_at": "2026-12-06T03:33:08",
-    "updated_at": "2026-12-16T09:11:55"
+    "updated_at": "2026-12-16T21:10:59"
   },
   {
-    "name": "omega",
-    "full_name": "future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "url": "https://github.com/future-agi/omega",
-    "stars": 1051,
-    "daily_stars": 217,
-    "language": "TypeScript",
-    "topics": [
-      "agent-framework",
-      "ai-agents",
-      "autonomous-agents",
-      "mcp",
-      "multi-agent",
-      "open-source",
-      "python",
-      "typescript"
-    ],
-    "created_at": "2026-12-10T07:24:56",
-    "updated_at": "2026-12-16T09:09:27"
-  },
-  {
-    "name": "Game-Anything",
-    "full_name": "HKUDS/Game-Anything",
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 7932,
-    "daily_stars": 215,
-    "language": "JavaScript",
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "browser-games",
-      "edtech",
-      "game-based-learning",
-      "game-development",
-      "game-generation",
-      "llm",
-      "reinforcement-learning",
-      "rl-environment"
-    ],
-    "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-16T09:08:09"
-  },
-  {
-    "name": "FreeHand",
-    "full_name": "microsoft/FreeHand",
-    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-    "url": "https://github.com/microsoft/FreeHand",
-    "stars": 12418,
-    "daily_stars": 198,
-    "language": "Python",
-    "topics": [
-      "agent-harness",
-      "agentopt",
-      "ai-agents",
-      "cli",
-      "coding-agent",
-      "llm-agents",
-      "terminal-agent"
-    ],
-    "created_at": "2026-11-17T09:07:41",
-    "updated_at": "2026-12-16T09:11:20"
-  },
-  {
-    "name": "grad",
-    "full_name": "Gradiated/grad",
-    "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-    "url": "https://github.com/Gradiated/grad",
-    "stars": 1152,
-    "daily_stars": 170,
-    "language": "TypeScript",
+    "name": "sleepytoken",
+    "full_name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 2012,
+    "daily_stars": 114,
+    "language": "Rust",
     "topics": [
       "ai",
-      "fine-tuning",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini-cli",
+      "grok",
       "llm",
-      "lora",
-      "machine-learning",
-      "mlops",
-      "post-training",
-      "training"
+      "overnight",
+      "productivity",
+      "rust",
+      "tokens"
     ],
-    "created_at": "2026-11-26T23:13:51",
-    "updated_at": "2026-12-16T09:15:55"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 8634,
-    "daily_stars": 127,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-16T09:15:54"
+    "created_at": "2026-12-08T11:07:44",
+    "updated_at": "2026-12-16T20:51:19"
   },
   {
     "name": "pdfctx",
     "full_name": "StanislavV01/pdfctx",
     "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
     "url": "https://github.com/StanislavV01/pdfctx",
-    "stars": 554,
-    "daily_stars": 116,
+    "stars": 660,
+    "daily_stars": 106,
     "language": "Python",
     "topics": [
       "agents",
@@ -213,33 +213,29 @@
       "sqlite"
     ],
     "created_at": "2026-11-27T01:20:32",
-    "updated_at": "2026-12-16T09:12:24"
+    "updated_at": "2026-12-16T21:14:18"
   },
   {
-    "name": "sleepytoken",
-    "full_name": "erkamyaman/sleepytoken",
-    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1898,
-    "daily_stars": 109,
-    "language": "Rust",
+    "name": "Game-Anything",
+    "full_name": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "stars": 8022,
+    "daily_stars": 90,
+    "language": "JavaScript",
     "topics": [
-      "ai",
+      "agentic-ai",
       "ai-agents",
-      "automation",
-      "claude-code",
-      "cli",
-      "codex",
-      "coding-agents",
-      "gemini-cli",
-      "grok",
+      "browser-games",
+      "edtech",
+      "game-based-learning",
+      "game-development",
+      "game-generation",
       "llm",
-      "overnight",
-      "productivity",
-      "rust",
-      "tokens"
+      "reinforcement-learning",
+      "rl-environment"
     ],
-    "created_at": "2026-12-08T11:07:44",
-    "updated_at": "2026-12-16T09:15:49"
+    "created_at": "2026-12-06T05:12:35",
+    "updated_at": "2026-12-16T20:43:50"
   }
 ]
