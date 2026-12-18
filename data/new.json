@@ -1,32 +1,11 @@
 [
   {
-    "name": "omega",
-    "full_name": "future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "url": "https://github.com/future-agi/omega",
-    "stars": 1878,
-    "daily_stars": 57,
-    "language": "TypeScript",
-    "topics": [
-      "agent-framework",
-      "ai-agents",
-      "autonomous-agents",
-      "mcp",
-      "multi-agent",
-      "open-source",
-      "python",
-      "typescript"
-    ],
-    "created_at": "2026-12-10T07:24:56",
-    "updated_at": "2026-12-18T05:44:16"
-  },
-  {
     "name": "opendesign-tv",
     "full_name": "nexu-io/opendesign-tv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
     "url": "https://github.com/nexu-io/opendesign-tv",
-    "stars": 1174,
-    "daily_stars": 189,
+    "stars": 1377,
+    "daily_stars": 203,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -51,15 +30,15 @@
       "video-generation"
     ],
     "created_at": "2026-12-14T16:35:31",
-    "updated_at": "2026-12-18T05:44:23"
+    "updated_at": "2026-12-18T15:09:11"
   },
   {
     "name": "prompt-and-agent-engineering",
     "full_name": "O2eg/prompt-and-agent-engineering",
     "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 964,
-    "daily_stars": 14,
+    "stars": 995,
+    "daily_stars": 31,
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -74,15 +53,15 @@
       "textbook"
     ],
     "created_at": "2026-12-10T21:52:25",
-    "updated_at": "2026-12-18T04:48:39"
+    "updated_at": "2026-12-18T14:58:07"
   },
   {
     "name": "keytremor",
     "full_name": "ds-kimi/keytremor",
     "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
     "url": "https://github.com/ds-kimi/keytremor",
-    "stars": 700,
-    "daily_stars": 15,
+    "stars": 720,
+    "daily_stars": 20,
     "language": "Python",
     "topics": [
       "accelerometer",
@@ -99,15 +78,38 @@
       "swift"
     ],
     "created_at": "2026-12-14T05:09:41",
-    "updated_at": "2026-12-18T05:31:37"
+    "updated_at": "2026-12-18T15:09:20"
+  },
+  {
+    "name": "a7s-builder",
+    "full_name": "A7s-AI/a7s-builder",
+    "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "stars": 570,
+    "daily_stars": 397,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cloudflare-d1",
+      "cloudflare-workers",
+      "codex",
+      "mcp",
+      "saas-starter",
+      "tanstack-start",
+      "typescript",
+      "vibe-coding"
+    ],
+    "created_at": "2026-12-14T15:33:41",
+    "updated_at": "2026-12-18T15:01:37"
   },
   {
     "name": "fde-cookbook",
     "full_name": "priyankavergadia/fde-cookbook",
     "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
     "url": "https://github.com/priyankavergadia/fde-cookbook",
-    "stars": 333,
-    "daily_stars": 2,
+    "stars": 337,
+    "daily_stars": 4,
     "language": "Python",
     "topics": [
       "agents",
@@ -132,7 +134,40 @@
       "system-design-interview"
     ],
     "created_at": "2026-12-11T06:53:10",
-    "updated_at": "2026-12-17T21:57:49"
+    "updated_at": "2026-12-18T14:04:31"
+  },
+  {
+    "name": "rustyard",
+    "full_name": "rustyardorg/rustyard",
+    "description": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "url": "https://github.com/rustyardorg/rustyard",
+    "stars": 316,
+    "daily_stars": 101,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "app-store",
+      "cli",
+      "cross-platform",
+      "desktop-app",
+      "developer-tools",
+      "iced",
+      "linux",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "package-manager",
+      "registry",
+      "rest-api",
+      "rust",
+      "rust-alternatives",
+      "rust-apps",
+      "windows"
+    ],
+    "created_at": "2026-12-14T13:17:13",
+    "updated_at": "2026-12-18T15:06:44"
   },
   {
     "name": "CryptoPerpML",
@@ -140,7 +175,7 @@
     "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
     "url": "https://github.com/Linus-Ma/CryptoPerpML",
     "stars": 283,
-    "daily_stars": 34,
+    "daily_stars": 0,
     "language": "Python",
     "topics": [
       "algorithmic-trading",
@@ -224,57 +259,36 @@
     "updated_at": "2026-12-16T19:05:11"
   },
   {
-    "name": "rustyard",
-    "full_name": "rustyardorg/rustyard",
-    "description": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
-    "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 215,
-    "daily_stars": 0,
+    "name": "vmix-pro",
+    "full_name": "ForgeSkyRiver9440/vmix-pro",
+    "description": "Vmix Pro; live video production and switching software for the Windows desktop; multi-camera mixing, NDI input support and real-time streaming output. Broadcast and event production teams.",
+    "url": "https://github.com/ForgeSkyRiver9440/vmix-pro",
+    "stars": 217,
+    "daily_stars": 62,
     "language": "Rust",
     "topics": [
-      "ai-agents",
-      "app-store",
-      "cli",
-      "cross-platform",
-      "desktop-app",
-      "developer-tools",
-      "iced",
-      "linux",
-      "macos",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "openapi",
-      "package-manager",
-      "registry",
-      "rest-api",
-      "rust",
-      "rust-alternatives",
-      "rust-apps",
-      "windows"
+      "broadcast",
+      "broadcasting",
+      "desktop-package",
+      "guide-vmix-pro",
+      "install-vmix-pro",
+      "live-production",
+      "obs",
+      "propresenter",
+      "setup-vmix-pro",
+      "video-switcher",
+      "vmix",
+      "vmix-pro",
+      "vmix-pro-broadcasting-workflow",
+      "vmix-pro-graphics-overlay",
+      "vmix-pro-live-production",
+      "vmix-review",
+      "vmix-tips",
+      "vmix-tutorial",
+      "windows-11",
+      "workflow"
     ],
-    "created_at": "2026-12-14T13:17:13",
-    "updated_at": "2026-12-18T05:45:22"
-  },
-  {
-    "name": "broken-sky",
-    "full_name": "witnesstodark/broken-sky",
-    "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
-    "url": "https://github.com/witnesstodark/broken-sky",
-    "stars": 203,
-    "daily_stars": 20,
-    "language": "C++",
-    "topics": [
-      "ai-agents",
-      "claude",
-      "game-development",
-      "mmorpg",
-      "multiplayer",
-      "open-source-game",
-      "unreal-engine",
-      "unreal-engine-5"
-    ],
-    "created_at": "2026-12-16T10:57:10",
-    "updated_at": "2026-12-18T05:44:50"
+    "created_at": "2026-12-15T22:23:20",
+    "updated_at": "2026-12-18T15:06:02"
   }
 ]
