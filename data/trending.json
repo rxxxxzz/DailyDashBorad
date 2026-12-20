@@ -1,11 +1,85 @@
 [
   {
+    "name": "shift",
+    "full_name": "chen9965/shift",
+    "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+    "url": "https://github.com/chen9965/shift",
+    "stars": 1391,
+    "daily_stars": 423,
+    "language": "JavaScript",
+    "topics": [
+      "agent-harness",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "git-worktree",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "opencode",
+      "parallel-processing",
+      "swe-bench",
+      "typescript"
+    ],
+    "created_at": "2026-11-30T17:27:36",
+    "updated_at": "2026-12-20T18:27:25"
+  },
+  {
+    "name": "tern",
+    "full_name": "stencil-hq/tern",
+    "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "url": "https://github.com/stencil-hq/tern",
+    "stars": 1418,
+    "daily_stars": 381,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "cross-platform",
+      "developer-tools",
+      "gpu-rendering",
+      "remote-terminal",
+      "rust",
+      "terminal",
+      "terminal-emulator",
+      "terminal-multiplexer"
+    ],
+    "created_at": "2026-12-08T23:15:03",
+    "updated_at": "2026-12-20T20:13:39"
+  },
+  {
+    "name": "pretrain-index",
+    "full_name": "Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "stars": 606,
+    "daily_stars": 373,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "cloudflare-pages",
+      "foundation-models",
+      "knowledge-base",
+      "llm",
+      "machine-learning",
+      "mcp",
+      "mcp-server",
+      "multimodal",
+      "pretraining"
+    ],
+    "created_at": "2026-12-19T21:14:14",
+    "updated_at": "2026-12-20T20:13:29"
+  },
+  {
     "name": "bob",
     "full_name": "Bndrwe/bob",
     "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2076,
-    "daily_stars": 571,
+    "stars": 2287,
+    "daily_stars": 211,
     "language": "Python",
     "topics": [
       "3d",
@@ -20,15 +94,15 @@
       "rendering"
     ],
     "created_at": "2026-12-18T20:56:48",
-    "updated_at": "2026-12-20T14:43:32"
+    "updated_at": "2026-12-20T20:13:37"
   },
   {
     "name": "forma",
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 33711,
-    "daily_stars": 397,
+    "stars": 33904,
+    "daily_stars": 193,
     "language": "Rust",
     "topics": [
       "3d",
@@ -41,69 +115,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-20T14:41:59"
-  },
-  {
-    "name": "omega",
-    "full_name": "future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "url": "https://github.com/future-agi/omega",
-    "stars": 2412,
-    "daily_stars": 176,
-    "language": "TypeScript",
-    "topics": [
-      "agent-framework",
-      "ai-agents",
-      "autonomous-agents",
-      "mcp",
-      "multi-agent",
-      "open-source",
-      "python",
-      "typescript"
-    ],
-    "created_at": "2026-12-10T07:24:56",
-    "updated_at": "2026-12-20T14:37:43"
-  },
-  {
-    "name": "AI-Engineering-Lab",
-    "full_name": "QuarkLocksmithDetect/AI-Engineering-Lab",
-    "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-    "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-    "stars": 145,
-    "daily_stars": 139,
-    "language": null,
-    "topics": [
-      "agentic-ai",
-      "agents",
-      "ai",
-      "ai-agents",
-      "ai-engineering",
-      "artificial-intelligence",
-      "generative-ai",
-      "large-language-models",
-      "llms",
-      "machine-learning",
-      "mcp",
-      "model-context-protocol",
-      "model-evaluation",
-      "multi-agent-systems",
-      "multimodal-ai",
-      "ocr",
-      "rag",
-      "retrieval-augmented-generation",
-      "tutorials",
-      "voice-agents"
-    ],
-    "created_at": "2026-12-09T13:15:21",
-    "updated_at": "2026-12-20T13:10:22"
+    "updated_at": "2026-12-20T20:13:09"
   },
   {
     "name": "rustyard",
     "full_name": "rustyardorg/rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 809,
-    "daily_stars": 104,
+    "stars": 874,
+    "daily_stars": 65,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -128,71 +148,36 @@
       "windows"
     ],
     "created_at": "2026-12-14T13:17:13",
-    "updated_at": "2026-12-20T14:40:00"
+    "updated_at": "2026-12-20T20:10:07"
   },
   {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 9158,
-    "daily_stars": 103,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-20T14:42:03"
-  },
-  {
-    "name": "mirabase",
-    "full_name": "mirabase/mirabase",
-    "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-    "url": "https://github.com/mirabase/mirabase",
-    "stars": 1001,
-    "daily_stars": 85,
+    "name": "omega",
+    "full_name": "future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "url": "https://github.com/future-agi/omega",
+    "stars": 2476,
+    "daily_stars": 64,
     "language": "TypeScript",
     "topics": [
-      "agent-memory",
-      "agentic-ai",
+      "agent-framework",
       "ai-agents",
-      "ai-memory",
-      "claude-code",
-      "context-engineering",
-      "filesystem",
-      "knowledge-base",
-      "langchain",
-      "llm",
-      "llm-memory",
-      "long-term-memory",
+      "autonomous-agents",
       "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "postgresql",
-      "rag",
-      "self-hosted",
-      "token-optimization",
-      "versioning"
+      "multi-agent",
+      "open-source",
+      "python",
+      "typescript"
     ],
-    "created_at": "2026-12-07T09:34:39",
-    "updated_at": "2026-12-20T14:41:21"
+    "created_at": "2026-12-10T07:24:56",
+    "updated_at": "2026-12-20T20:08:09"
   },
   {
     "name": "ontology-anything",
     "full_name": "gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
     "url": "https://github.com/gogoymh/ontology-anything",
-    "stars": 1425,
-    "daily_stars": 65,
+    "stars": 1488,
+    "daily_stars": 63,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -210,40 +195,38 @@
       "yuniverse"
     ],
     "created_at": "2026-12-06T03:33:08",
-    "updated_at": "2026-12-20T14:43:02"
+    "updated_at": "2026-12-20T20:11:42"
   },
   {
-    "name": "kelvin",
-    "full_name": "hridaya423/kelvin",
-    "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-    "url": "https://github.com/hridaya423/kelvin",
-    "stars": 634,
-    "daily_stars": 63,
-    "language": "Rust",
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 9205,
+    "daily_stars": 47,
+    "language": "Assembly",
     "topics": [
-      "ai-agents",
-      "autorouter",
-      "claude-code",
-      "eda",
-      "electronics",
-      "kicad",
-      "mcp",
-      "mcp-server",
-      "pcb",
-      "pcb-design",
-      "rust",
-      "wgpu"
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
     ],
-    "created_at": "2026-12-03T19:02:01",
-    "updated_at": "2026-12-20T14:43:29"
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-20T20:08:18"
   },
   {
     "name": "opendesign-tv",
     "full_name": "nexu-io/opendesign-tv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
     "url": "https://github.com/nexu-io/opendesign-tv",
-    "stars": 1711,
-    "daily_stars": 62,
+    "stars": 1748,
+    "daily_stars": 37,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -268,6 +251,6 @@
       "video-generation"
     ],
     "created_at": "2026-12-14T16:35:31",
-    "updated_at": "2026-12-20T14:42:06"
+    "updated_at": "2026-12-20T20:10:44"
   }
 ]
