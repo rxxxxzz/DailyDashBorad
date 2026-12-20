@@ -4,8 +4,8 @@
     "full_name": "Bndrwe/bob",
     "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 1159,
-    "daily_stars": 189,
+    "stars": 1505,
+    "daily_stars": 346,
     "language": "Python",
     "topics": [
       "3d",
@@ -20,15 +20,15 @@
       "rendering"
     ],
     "created_at": "2026-12-18T20:56:48",
-    "updated_at": "2026-12-19T23:15:44"
+    "updated_at": "2026-12-20T05:29:14"
   },
   {
     "name": "forma",
     "full_name": "wrong-nebula/forma",
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 33137,
-    "daily_stars": 88,
+    "stars": 33314,
+    "daily_stars": 177,
     "language": "Rust",
     "topics": [
       "3d",
@@ -41,15 +41,15 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07",
-    "updated_at": "2026-12-19T23:16:04"
+    "updated_at": "2026-12-20T05:29:32"
   },
   {
     "name": "rustyard",
     "full_name": "rustyardorg/rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 649,
-    "daily_stars": 39,
+    "stars": 705,
+    "daily_stars": 56,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -74,15 +74,61 @@
       "windows"
     ],
     "created_at": "2026-12-14T13:17:13",
-    "updated_at": "2026-12-19T23:09:54"
+    "updated_at": "2026-12-20T05:27:36"
+  },
+  {
+    "name": "Game-Anything",
+    "full_name": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "stars": 8583,
+    "daily_stars": 45,
+    "language": "JavaScript",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning",
+      "game-development",
+      "game-generation",
+      "llm",
+      "reinforcement-learning",
+      "rl-environment"
+    ],
+    "created_at": "2026-12-06T05:12:35",
+    "updated_at": "2026-12-20T05:27:11"
+  },
+  {
+    "name": "llm.asm",
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "stars": 9055,
+    "daily_stars": 40,
+    "language": "Assembly",
+    "topics": [
+      "assembly",
+      "avx2",
+      "bare-metal",
+      "llm",
+      "machine-learning",
+      "nasm",
+      "osdev",
+      "qwen",
+      "transformer",
+      "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51",
+    "updated_at": "2026-12-20T05:24:21"
   },
   {
     "name": "kelvin",
     "full_name": "hridaya423/kelvin",
     "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
     "url": "https://github.com/hridaya423/kelvin",
-    "stars": 533,
-    "daily_stars": 27,
+    "stars": 571,
+    "daily_stars": 38,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -99,15 +145,98 @@
       "wgpu"
     ],
     "created_at": "2026-12-03T19:02:01",
-    "updated_at": "2026-12-19T23:15:46"
+    "updated_at": "2026-12-20T05:27:13"
+  },
+  {
+    "name": "opendesign-tv",
+    "full_name": "nexu-io/opendesign-tv",
+    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "url": "https://github.com/nexu-io/opendesign-tv",
+    "stars": 1649,
+    "daily_stars": 33,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dramabox",
+      "dsh",
+      "dsh-plugin",
+      "ffmpeg",
+      "higgsfield-alternative",
+      "libtv-alternative",
+      "local-first",
+      "mcp",
+      "minimax",
+      "motion-comic",
+      "reelshort",
+      "short-drama",
+      "video-generation"
+    ],
+    "created_at": "2026-12-14T16:35:31",
+    "updated_at": "2026-12-20T05:24:44"
+  },
+  {
+    "name": "clipy",
+    "full_name": "clipy-recorder/clipy",
+    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "stars": 4288,
+    "daily_stars": 26,
+    "language": "Rust",
+    "topics": [
+      "agent-readable",
+      "ai-agents",
+      "arec",
+      "claude-code",
+      "codex",
+      "cursor",
+      "local-first",
+      "macos",
+      "privacy",
+      "rust",
+      "screen-recorder",
+      "screen-recording",
+      "tauri",
+      "transcription",
+      "typescript",
+      "windows"
+    ],
+    "created_at": "2026-11-22T16:08:49",
+    "updated_at": "2026-12-20T05:25:37"
+  },
+  {
+    "name": "omega",
+    "full_name": "future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "url": "https://github.com/future-agi/omega",
+    "stars": 2236,
+    "daily_stars": 24,
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "multi-agent",
+      "open-source",
+      "python",
+      "typescript"
+    ],
+    "created_at": "2026-12-10T07:24:56",
+    "updated_at": "2026-12-20T05:23:18"
   },
   {
     "name": "ontology-anything",
     "full_name": "gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
     "url": "https://github.com/gogoymh/ontology-anything",
-    "stars": 1337,
-    "daily_stars": 20,
+    "stars": 1360,
+    "daily_stars": 23,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -125,143 +254,6 @@
       "yuniverse"
     ],
     "created_at": "2026-12-06T03:33:08",
-    "updated_at": "2026-12-19T23:15:33"
-  },
-  {
-    "name": "videoscribe-pro",
-    "full_name": "quiet-debug-south/videoscribe-pro",
-    "description": "Videoscribe Pro; whiteboard animation software for the Windows desktop; hand-drawn scene rendering, voiceover sync and export presets. Marketing and training content creators.",
-    "url": "https://github.com/quiet-debug-south/videoscribe-pro",
-    "stars": 385,
-    "daily_stars": 20,
-    "language": "Rust",
-    "topics": [
-      "alternative-to-videoscribe-pro",
-      "creative-toolkit",
-      "explainer-video",
-      "hyperframes",
-      "nlp",
-      "streamlit",
-      "video-to-text",
-      "videoscribe",
-      "videoscribe-desktop",
-      "videoscribe-pro-2026",
-      "videoscribe-pro-desktop",
-      "videoscribe-pro-release",
-      "videoscribe-pro-review",
-      "videoscribe-pro-system-requirements",
-      "videoscribe-pro-tutorial",
-      "videoscribe-pro-v2026",
-      "videoscribe-review",
-      "videoscribe-tutorial",
-      "workflow",
-      "youtube"
-    ],
-    "created_at": "2026-12-15T22:37:52",
-    "updated_at": "2026-12-19T23:07:33"
-  },
-  {
-    "name": "Game-Anything",
-    "full_name": "HKUDS/Game-Anything",
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 8538,
-    "daily_stars": 19,
-    "language": "JavaScript",
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "browser-games",
-      "edtech",
-      "game-based-learning",
-      "game-development",
-      "game-generation",
-      "llm",
-      "reinforcement-learning",
-      "rl-environment"
-    ],
-    "created_at": "2026-12-06T05:12:35",
-    "updated_at": "2026-12-19T23:09:27"
-  },
-  {
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 9015,
-    "daily_stars": 19,
-    "language": "Assembly",
-    "topics": [
-      "assembly",
-      "avx2",
-      "bare-metal",
-      "llm",
-      "machine-learning",
-      "nasm",
-      "osdev",
-      "qwen",
-      "transformer",
-      "x86-64"
-    ],
-    "created_at": "2026-11-25T07:28:51",
-    "updated_at": "2026-12-19T22:55:02"
-  },
-  {
-    "name": "vmix-pro",
-    "full_name": "ForgeSkyRiver9440/vmix-pro",
-    "description": "Vmix Pro; live video production and switching software for the Windows desktop; multi-camera mixing, NDI input support and real-time streaming output. Broadcast and event production teams.",
-    "url": "https://github.com/ForgeSkyRiver9440/vmix-pro",
-    "stars": 389,
-    "daily_stars": 17,
-    "language": "Rust",
-    "topics": [
-      "broadcast",
-      "broadcasting",
-      "desktop-package",
-      "guide-vmix-pro",
-      "install-vmix-pro",
-      "live-production",
-      "obs",
-      "propresenter",
-      "setup-vmix-pro",
-      "video-switcher",
-      "vmix",
-      "vmix-pro",
-      "vmix-pro-broadcasting-workflow",
-      "vmix-pro-graphics-overlay",
-      "vmix-pro-live-production",
-      "vmix-review",
-      "vmix-tips",
-      "vmix-tutorial",
-      "windows-11",
-      "workflow"
-    ],
-    "created_at": "2026-12-15T22:23:20",
-    "updated_at": "2026-12-19T22:49:11"
-  },
-  {
-    "name": "gamedev-craft",
-    "full_name": "ndragun92/gamedev-craft",
-    "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
-    "url": "https://github.com/ndragun92/gamedev-craft",
-    "stars": 227,
-    "daily_stars": 15,
-    "language": "Python",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "game-design",
-      "game-development",
-      "game-feel",
-      "game-performance",
-      "gamedev",
-      "indie-games",
-      "playtesting"
-    ],
-    "created_at": "2026-12-17T20:44:35",
-    "updated_at": "2026-12-19T23:09:51"
+    "updated_at": "2026-12-20T05:11:29"
   }
 ]
