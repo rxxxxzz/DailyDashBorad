@@ -172,3 +172,13 @@ cython_debug/
 
 # env
 .env/**
+
+# Generated dashboard data
+/data/
+/frontend/public/data/
+*.tmp
+__pycache__/
+
+# Local verification tooling (portable Node etc.)
+/.tools/
+/frontend/node_modules/
